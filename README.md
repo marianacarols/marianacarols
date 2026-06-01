@@ -1,16 +1,21 @@
-## Hi there 👋
 
-<!--
-**marianacarols/marianacarols** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+### Mariana Carolina Saraiva
+#### Brazilian | 29 years old
+Veterinarian 🩺🐾
 
-Here are some ideas to get you started:
+🚀 Transitioning into Software Development 👾
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Currently Learning: *C | C# | .NET |  HTML | CSS | JavaScript*
+
+🌐 Aspiring Full-Stack Developer
+
+⚙️ Currently focusing on Back-End Development
+
+#### find me. 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariana-carolina-saraiva/)
+
+[![Instagram](https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/marianasaraiva.vet/)
+
+
+[![Gmail](https://img.shields.io/badge/Gmail-mariana.codedev%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mariana.codedev@gmail.com)
